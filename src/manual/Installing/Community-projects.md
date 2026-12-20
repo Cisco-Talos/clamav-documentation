@@ -114,6 +114,12 @@ Haraka is attractive to two audiences:
 
 [Get Haraka](https://github.com/haraka/Haraka)
 
+#### IA-N Pare-feu | clamd
+
+IA-N Pare-feu is a free and open-source (GPL-3.0) firewall for small businesses, installed as a transparent bridge. Its mail gateway uses Rspamd, which has attachments scanned by ClamAV through clamd and rejects infected messages.
+
+[Get IA-N Pare-feu](https://github.com/ElectroniSafe/ia-n-pare-feu)
+
 ### Web & FTP Tools
 
 #### Clammit | clamd
