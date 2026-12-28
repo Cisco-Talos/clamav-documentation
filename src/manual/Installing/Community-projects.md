@@ -58,7 +58,7 @@ ClamSMTP is an SMTP filter for Postfix and other mail servers that checks for vi
 
 #### Clapf | libclamav
 
-[Clapf](https://clapf.org/wiki/start) is a clamav based virus scanning and anti-spam content filter for Postfix.
+[Clapf](https://clapf.org/) is a clamav based virus scanning and anti-spam content filter for Postfix.
 
 [Get clapf](https://bitbucket.org/jsuto/clapf/src/master/)
 
@@ -66,7 +66,7 @@ ClamSMTP is an SMTP filter for Postfix and other mail servers that checks for vi
 
 Starting with [release 4.50](https://www.exim.org/exim-html-current/doc/html/spec_html/ch-content_scanning_at_acl_time.html), [Exim](https://www.exim.org/) natively supports ClamAV.
 
-[Get exim](https://www.exim.org/mirrors.html)
+[Get exim](https://www.exim.org/download.html)
 
 ### Others
 
@@ -104,7 +104,7 @@ avfilter by Alessandro Vesely. A C forking filter using libclamav.
 
 #### Haraka | clamd
 
-Haraka is a robust MTA written in node.js, with a modular architecture that lets plugins control nearly every aspect of the SMTP conversation. There is a large selection of included plugins, including a clamav plugin (docs, source) that filters messages [using clamd](https://github.com/haraka/Haraka/blob/master/docs/plugins/clamd.md).
+Haraka is a robust MTA written in node.js, with a modular architecture that lets plugins control nearly every aspect of the SMTP conversation. There is a large selection of included plugins, including a clamav plugin (docs, source) that filters messages [using clamd](https://github.com/haraka/haraka-plugin-clamd).
 
 Haraka is attractive to two audiences:
 
@@ -140,7 +140,7 @@ Scan new objects added to any s3 bucket using AWS Lambda.
 
 An aws-cdk construct that uses ClamAV® to scan objects in Amazon S3 for viruses. The construct provides a flexible interface for a system to act based on the results of a ClamAV virus scan.
 
-[Get cdk-serverless-clamscan](https://github.com/awslabs/cdk-serverless-clamscann)
+[Get cdk-serverless-clamscan](https://github.com/awslabs/cdk-serverless-clamscan)
 
 #### Antivirus for Amazon S3
 
@@ -233,7 +233,7 @@ Claws Mail is a user-friendly, lightweight, and fast email client. Claws Mail ha
 
 #### Kmail | clamscan
 
-Mail is a fully-featured email client that fits nicely into the K Desktop Environment, KDE. It supports [attachment scanning with clamscan](https://docs.kde.org/stable5/en/kmail/kmail2/the-anti-virus-wizard.html).
+Mail is a fully-featured email client that fits nicely into the K Desktop Environment, KDE. It supports [attachment scanning with clamscan](https://docs.kde.org/stable_kf6/en/kmail/kmail2/the-anti-virus-wizard.html).
 
 [Get Kmail](https://apps.kde.org/kmail2/)
 
@@ -313,7 +313,7 @@ A simple PHP class for scanning files using a LOCAL ClamAV/clamd install either 
 
 clamd is a portable Python module to use the ClamAV anti-virus engine on Windows, Linux, MacOSX and other platforms. It requires a running instance of the clamd daemon.
 
-This is a fork of pyClamd v0.2.0 created by Philippe Lagadec and published on his website: http://www.decalage.info/en/python/pyclamd which in turn is a slightly improved version of pyClamd v0.1.1 created by Alexandre Norman and published on his website: http://xael.org/norman/python/pyclamd/
+This is a fork of pyClamd v0.2.0 created by Philippe Lagadec and published on his website: https://www.decalage.info/python/pyclamd which in turn is a slightly improved version of pyClamd v0.1.1 created by Alexandre Norman and published on his website: http://xael.org/norman/python/pyclamd/
 
 [Get clamd](https://github.com/graingert/python-clamd)
 
@@ -327,7 +327,7 @@ Python wrapper for libclamav using `ctypes`. Python ClamAV is a part of the Clam
 
 Add virus detection capabilities to your python software in an efficient and easy way.
 
-[Get pyClamd](http://www.decalage.info/en/python/pyclamd)
+[Get pyClamd](https://www.decalage.info/python/pyclamd)
 
 ### Java
 
