@@ -166,6 +166,12 @@ mod_clamav is an Apache virus scanning filter. It was written and is currently m
 
 [Get phpMussel](https://github.com/phpMussel/phpMussel)
 
+#### ClamAV Upload Check for WordPress | clamd
+
+[ClamAV Upload Check](https://arabyhost.com/en/guides/wordpress-clamav-upload-scan/) is one PHP file for WordPress that sends every uploaded file to ClamD before other plugins see it: files from contact forms, the media library, the REST API and XML-RPC. An infected file is deleted, and its sender is told why it was not accepted.
+
+[Get ClamAV Upload Check](https://github.com/arabyhost/wordpress-clamd-uploads)
+
 #### SpamAssassin - ClamAVPlugin | clamd
 
 A ClamAV plug in fpr SpamAssassin 3.X
@@ -400,3 +406,9 @@ ClamWin is a Free Antivirus program for Microsoft Windows 10 / 8 / 7 / Vista / X
 Xylent Antivirus is a Python-based GUI and cross platform interface for ClamAV. Xylent Antivirus provides a very large (multi-gigabyte) collection of ClamAV signatures and Yara rules.
 
 [Get Xylent Antivirus](https://xylent.sourceforge.io)
+
+### clamav-whatsapp | clamd, clamscan
+
+[clamav-whatsapp](https://arabybot.com/integrations/clamav?lang=en) is a `VirusEvent` command that sends a WhatsApp message when ClamD finds something, by way of ArabyBot, a paid service for the WhatsApp Business API. Files found together become one message. It can also read the output of a nightly ClamScan, and it comes with the AppArmor lines that a `VirusEvent` command needs on Debian and Ubuntu. Written in Python, with no dependencies.
+
+[Get clamav-whatsapp](https://github.com/arabybot/clamav-whatsapp)
